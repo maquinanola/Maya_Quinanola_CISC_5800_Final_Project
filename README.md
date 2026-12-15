@@ -18,7 +18,7 @@ Both models used the same eight admission variables and the same 190,472 test ep
 
 The trees identified 1,365 more dropouts overall and made 693 fewer false alarms than logistic regression. They still missed 31,460 of the 64,892 dropouts. Recall varied widely by treatment setting.
 
-![Recall by treatment setting for both models](figures/setting_recall.png)
+![Recall by treatment setting for both models](teds-dropout/figures/setting_recall.png)
 
 ## What helped?
 
